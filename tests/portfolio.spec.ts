@@ -49,7 +49,7 @@ for (const locale of ['en', 'es']) {
     await expect(page.locator('.project-card')).toHaveCount(3);
     await page.getByTestId('filter-qa').click();
     await expect(page.locator('.project-card')).toHaveCount(1);
-    await expect(page.getByTestId('project-pom-selenium')).toBeVisible();
+    await expect(page.getByTestId('project-ai-test-case-generator')).toBeVisible();
     await page.getByTestId('filter-development').click();
     await expect(page.locator('.project-card')).toHaveCount(2);
     await page.getByTestId('filter-all').click();

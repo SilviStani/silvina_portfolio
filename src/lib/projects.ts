@@ -153,6 +153,6 @@ export const archiveProjects: Project[] = [
   },
   ...projects,
 ];
-export const featuredProjects = ['henryapp', 'pom-selenium', 'walter'].map(
+export const featuredProjects = ['henryapp', 'ai-test-case-generator', 'walter'].map(
   (id) => projects.find((project) => project.id === id)!
 );

@@ -7,7 +7,7 @@ import { data } from '../Portfolio/data.js';
 // Select 3 featured projects: Full Stack, QA Automation, and Frontend
 const featuredProjects = [
   data.find((p) => p.id === 'henryapp'), // Full Stack
-  data.find((p) => p.id === 'pom-selenium'), // QA Automation
+  data.find((p) => p.id === 'ai-test-case-generator'), // QA Automation
   data.find((p) => p.id === 'walter'), // Frontend
 ].filter(Boolean);
 

@@ -61,7 +61,7 @@ export const data = [
     tags: ['Next.js', 'JavaScript', 'SCSS'],
     srcGit: 'https://github.com/SilviStani/silvina_portfolio',
     srcWeb: 'https://silvina-portfolio.vercel.app',
-    image: '/assets/my-webpage.png',
+    image: '/assets/silvina-dev.png',
   },
   {
     id: 'azul-profundo',
@@ -90,7 +90,7 @@ export const data = [
     desc: 'Limpieza de Tapizados en Corrientes y Chaco, Argentina.',
     tags: ['Next.js', 'JavaScript', 'CSS'],
     srcGit: 'https://github.com/SilviStani/walter-limpieza-tapizados-migration',
-    srcWeb: 'https://walter-limpieza-tapizados.digital/',
+    srcWeb: 'https://walterlimpiezatapizados.vercel.app/',
     image: '/assets/Walter-tapizados.png',
   },
   {
